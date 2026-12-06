@@ -26,6 +26,10 @@ window.WLW_CATALOG = {
         "year": 2024
       },
       {
+        "title": "All's Fair",
+        "year": 2025
+      },
+      {
         "title": "Andor",
         "year": 2022
       },
@@ -40,6 +44,10 @@ window.WLW_CATALOG = {
       {
         "title": "The Beast in Me",
         "year": 2025
+      },
+      {
+        "title": "The Body",
+        "year": 2026
       },
       {
         "title": "Bridgerton",
@@ -140,6 +148,10 @@ window.WLW_CATALOG = {
       {
         "title": "Long Story Short",
         "year": 2025
+      },
+      {
+        "title": "Marvel's Agent Carter",
+        "year": 2015
       },
       {
         "title": "Monster: The Lizzie Borden Story",
@@ -429,12 +441,27 @@ window.WLW_CATALOG = {
         "year": 2013
       },
       {
+        "title": "Slo Pitch",
+        "year": 2026
+      },
+      {
         "title": "Warrior Nun",
         "year": 2020
       },
       {
         "title": "Wynonna Earp",
         "year": 2016
+      }
+    ]
+  },
+  "BRA": {
+    "code": "BRA",
+    "title": "BRA",
+    "type": "country",
+    "movies": [
+      {
+        "title": "The Gift of Deceit",
+        "year": 2026
       }
     ]
   },

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-14T08:56:03.140Z",
+  "generatedAt": "2026-12-06T11:19:19.336Z",
   "titles": {
     "13 Reasons Why": {
       "tmdbId": 66788,
@@ -43,77 +43,77 @@
           "id": 1853442,
           "name": "Cody Banta",
           "character": "Opponent",
-          "order": 549,
+          "order": 548,
           "profilePath": ""
         },
         {
           "id": 2622546,
           "name": "Marwa Bernstein",
           "character": "Interviewer #5",
-          "order": 554,
+          "order": 553,
           "profilePath": "/2DKb1kKmohMLV932KaAUJwcD1M0.jpg"
         },
         {
           "id": 2026291,
           "name": "Sharline Liu",
           "character": "Desk Officer",
-          "order": 558,
+          "order": 557,
           "profilePath": ""
         },
         {
           "id": 1582462,
           "name": "John Ryan McLaughlin",
           "character": "Gun Dealer",
-          "order": 559,
+          "order": 558,
           "profilePath": "/uFXaeDTOnL0sDR0JRB9QpGuPTEt.jpg"
         },
         {
           "id": 1342187,
           "name": "Cody Bollinger",
           "character": "Boxing Opponent",
-          "order": 561,
+          "order": 560,
           "profilePath": ""
         },
         {
           "id": 237911,
           "name": "Michael Ray Wisely",
           "character": "Coach Ross",
-          "order": 564,
+          "order": 563,
           "profilePath": "/4TUyVXE87daAFAW54YghoOKoPHr.jpg"
         },
         {
           "id": 2534579,
           "name": "Austin Aaron",
           "character": "Jock / Luke Holliday",
-          "order": 589,
+          "order": 588,
           "profilePath": "/lbCWwB3TQOrD0sdaj32hM7BgCnt.jpg"
         },
         {
           "id": 2672333,
           "name": "Moises Chavez",
           "character": "Javier",
-          "order": 594,
+          "order": 593,
           "profilePath": "/5XFmhlC2DzLmbhhBH8TrRzpRbnA.jpg"
         },
         {
           "id": 2955545,
           "name": "Jamie Ballesta",
           "character": "Sophomore Girl",
-          "order": 602,
+          "order": 601,
           "profilePath": "/g6I2vlFELspqgLt9gDyEcJX8f1f.jpg"
         },
         {
           "id": 2955547,
           "name": "Hannah Perko-Engel",
           "character": "Other Girl",
-          "order": 603,
+          "order": 602,
           "profilePath": "/uLoNYAhBRlXSxaFywp44qL7fYmm.jpg"
         },
         {
           "id": 2955549,
           "name": "Ravina Nagra",
           "character": "Cheerleader",
-          "order": 604,
+          "order": 603,
           "profilePath": "/rzAgTKHC4DHNFBkwPg7mZYA1HwG.jpg"
         }
       ]
@@ -271,7 +271,7 @@
         {
           "id": 1968873,
           "name": "Cody Rain Murray",
-          "character": "Conductor (as Cody Murray) / Interviewer (as Cody Murray)",
+          "character": "Interviewer (as Cody Murray) / Conductor (as Cody Murray)",
           "order": 796,
           "profilePath": ""
         },
@@ -376,7 +376,7 @@
         {
           "id": 1330536,
           "name": "James Grabowski",
-          "character": "Man / Computer (voice) / Movie Man",
+          "character": "Computer (voice) / Man / Movie Man",
           "order": 877,
           "profilePath": ""
         },
@@ -483,7 +483,7 @@
           "name": "Will Deutsch",
           "character": "Drunk Hipster Cow",
           "order": 1034,
-          "profilePath": ""
+          "profilePath": "/cRTDioFgT1cEPopel609VfluUQs.jpg"
         },
         {
           "id": 239758,
@@ -558,7 +558,7 @@
         {
           "id": 1968889,
           "name": "JC Grigg",
-          "character": "Paul / Subway Announcer (voice)",
+          "character": "Subway Announcer (voice) / Paul",
           "order": 1080,
           "profilePath": ""
         },
@@ -781,32 +781,39 @@
       "tmdbId": 15260,
       "candidates": [
         {
-          "id": 1450331,
-          "name": "James Baxter",
-          "character": "James Baxter (voice)",
-          "order": 595,
-          "profilePath": "/lKuG6c7dY8kLEBTBn0SQifoRwUJ.jpg"
-        },
-        {
           "id": 1684251,
           "name": "Steve Wolfhard",
           "character": "Slimy D (voice)",
-          "order": 617,
+          "order": 616,
           "profilePath": ""
         },
         {
           "id": 1757576,
           "name": "Hayden Ezzy",
           "character": "Fern (voice)",
-          "order": 668,
+          "order": 667,
           "profilePath": ""
         },
         {
           "id": 4438567,
           "name": "Thu Tran",
           "character": "AMO / Additional Voices (voice)",
-          "order": 684,
+          "order": 683,
           "profilePath": "/rXFVlLy5JOIaJKrc1LKCo6xDA9z.jpg"
+        },
+        {
+          "id": 6689663,
+          "name": "Wendy Linehan",
+          "character": "Goliad (voice)",
+          "order": 708,
+          "profilePath": ""
+        },
+        {
+          "id": 6689664,
+          "name": "Henry Linehan",
+          "character": "Stormo (voice)",
+          "order": 709,
+          "profilePath": ""
         }
       ]
     },
@@ -847,18 +854,135 @@
           "profilePath": "/af6cGs04pewtONokK7pimftTanK.jpg"
         },
         {
-          "id": 4179084,
-          "name": "James Bostick",
-          "character": "EMT",
-          "order": 523,
-          "profilePath": ""
-        },
-        {
           "id": 2004018,
           "name": "Hannah Lowther",
           "character": "Forest Witch",
           "order": 528,
           "profilePath": "/t7snQjolYbQrWcLEDDYqTSGUGRa.jpg"
+        }
+      ]
+    },
+    "All's Fair": {
+      "tmdbId": 258742,
+      "candidates": [
+        {
+          "id": 4437909,
+          "name": "Leo Erickson",
+          "character": "Brewster",
+          "order": 507,
+          "profilePath": ""
+        },
+        {
+          "id": 1743383,
+          "name": "Elan Maier",
+          "character": "Yitzhak",
+          "order": 510,
+          "profilePath": ""
+        },
+        {
+          "id": 4752188,
+          "name": "Juliette Mae Diamond",
+          "character": "Amabel Lane",
+          "order": 545,
+          "profilePath": ""
+        },
+        {
+          "id": 4921116,
+          "name": "Jacob Dacus",
+          "character": "Young Sean",
+          "order": 549,
+          "profilePath": ""
+        },
+        {
+          "id": 5464842,
+          "name": "Kaitlyn Cote",
+          "character": "Young Juliana",
+          "order": 550,
+          "profilePath": ""
+        },
+        {
+          "id": 5824233,
+          "name": "Christian Guevara",
+          "character": "Boxing Coach",
+          "order": 552,
+          "profilePath": ""
+        },
+        {
+          "id": 3977495,
+          "name": "Amitai Porat",
+          "character": "Mike",
+          "order": 555,
+          "profilePath": ""
+        },
+        {
+          "id": 2688778,
+          "name": "Nicole Margulis",
+          "character": "Susan",
+          "order": 560,
+          "profilePath": ""
+        },
+        {
+          "id": 5867312,
+          "name": "Bookie Schwartz",
+          "character": "Celia",
+          "order": 566,
+          "profilePath": ""
+        },
+        {
+          "id": 5868075,
+          "name": "Bex Allred",
+          "character": "Model #1",
+          "order": 569,
+          "profilePath": ""
+        },
+        {
+          "id": 5868076,
+          "name": "Nyawuta Chol",
+          "character": "Model #2",
+          "order": 570,
+          "profilePath": ""
+        },
+        {
+          "id": 5868077,
+          "name": "VI",
+          "character": "Model #3",
+          "order": 571,
+          "profilePath": ""
+        },
+        {
+          "id": 5868078,
+          "name": "Sydney Bair",
+          "character": "Model #4",
+          "order": 572,
+          "profilePath": ""
+        },
+        {
+          "id": 6601412,
+          "name": "Peyton Dix",
+          "character": "Ava",
+          "order": 579,
+          "profilePath": ""
+        },
+        {
+          "id": 6568304,
+          "name": "Taylor Brightman",
+          "character": "Naomi",
+          "order": 581,
+          "profilePath": ""
+        },
+        {
+          "id": 5829905,
+          "name": "Benny Buckley",
+          "character": "Augie Bloom",
+          "order": 594,
+          "profilePath": ""
+        },
+        {
+          "id": 2844493,
+          "name": "Rachel Leyco",
+          "character": "Nurse",
+          "order": 608,
+          "profilePath": ""
         }
       ]
     },
@@ -1036,7 +1160,7 @@
         {
           "id": 2487731,
           "name": "Liam Cook",
-          "character": "Senator #5 / Freedi Pamular",
+          "character": "Freedi Pamular / Senator #5",
           "order": 691,
           "profilePath": ""
         },
@@ -1109,13 +1233,6 @@
           "character": "Lounge #1",
           "order": 756,
           "profilePath": "/5RTxnLZzneqdIAB2XaguULDtEH8.jpg"
-        },
-        {
-          "id": 2061879,
-          "name": "Ross Hatt",
-          "character": "Lounge #2",
-          "order": 757,
-          "profilePath": "/5FKIImFCpbRzcyyBzyUXDLfvcdd.jpg"
         },
         {
           "id": 2771655,
@@ -1548,7 +1665,7 @@
           "name": "Paul Hilgedieck",
           "character": "Beppo",
           "order": 503,
-          "profilePath": "/aAde1cIytTZvEgluHwobBR6MgZQ.jpg"
+          "profilePath": ""
         },
         {
           "id": 1464255,
@@ -2278,13 +2395,6 @@
           "character": "Marissa's Grandmother",
           "order": 525,
           "profilePath": ""
-        },
-        {
-          "id": 2571780,
-          "name": "Sanford Kelley",
-          "character": "Prosecutor",
-          "order": 527,
-          "profilePath": "/5WhWfScrZJ8rpybyguMJLUbQ8qN.jpg"
         },
         {
           "id": 2571783,
@@ -4180,13 +4290,6 @@
           "profilePath": ""
         },
         {
-          "id": 3557390,
-          "name": "Moheb Jindran",
-          "character": "Surgeon",
-          "order": 995,
-          "profilePath": "/uOuRAYLRxDR7A5JKcPrhb6Z1R4O.jpg"
-        },
-        {
           "id": 5361711,
           "name": "Luca Chutskoff",
           "character": "Commercial Kid 1",
@@ -4374,7 +4477,7 @@
         {
           "id": 3670897,
           "name": "Jason Byrd",
-          "character": "Ben / Chemistry Student",
+          "character": "Chemistry Student / Ben",
           "order": 680,
           "profilePath": ""
         },
@@ -4444,7 +4547,7 @@
         {
           "id": 3944044,
           "name": "Dana Cortez",
-          "character": "Anchor #4 / TV Reporter",
+          "character": "TV Reporter / Anchor #4",
           "order": 736,
           "profilePath": ""
         },
@@ -4521,7 +4624,7 @@
         {
           "id": 4327774,
           "name": "Ashley Kajiki",
-          "character": "Pollos Manager / Restaurant Manager",
+          "character": "Restaurant Manager / Pollos Manager",
           "order": 759,
           "profilePath": ""
         },
@@ -5651,7 +5754,7 @@
           "name": "Stefan Umstead",
           "character": "Paramedic",
           "order": 1055,
-          "profilePath": ""
+          "profilePath": "/kFCgcOtfx31uQbKFohC7u4pD8Pj.jpg"
         },
         {
           "id": 1811691,
@@ -6371,7 +6474,7 @@
           "name": "Norma Bastidas",
           "character": "Time Master Captain #3",
           "order": 803,
-          "profilePath": ""
+          "profilePath": "/zNcmY2eQWb4UIghVDZsHADgPHba.jpg"
         },
         {
           "id": 1729900,
@@ -6502,7 +6605,7 @@
         {
           "id": 3103202,
           "name": "Oliver Birmingham",
-          "character": "Bully / Gus",
+          "character": "Gus / Bully",
           "order": 906,
           "profilePath": ""
         },
@@ -6691,7 +6794,7 @@
         {
           "id": 3103586,
           "name": "Teresa Riley",
-          "character": "Choir Singer #1 / Church Choir #3",
+          "character": "Church Choir #3 / Choir Singer #1",
           "order": 1043,
           "profilePath": ""
         },
@@ -6815,13 +6918,6 @@
           "profilePath": ""
         },
         {
-          "id": 3104734,
-          "name": "Riley Orr",
-          "character": "'Atom' Actor",
-          "order": 1164,
-          "profilePath": "/oybiPPoJIdnU3KP4f2sqQyzCI16.jpg"
-        },
-        {
           "id": 3104736,
           "name": "Emmerson Sadler",
           "character": "Lita at 5 & 7 Years Old",
@@ -6848,13 +6944,6 @@
           "character": "Bro",
           "order": 1189,
           "profilePath": "/oQ3AEUrKGXEtxZjhVSxwveaFoO7.jpg"
-        },
-        {
-          "id": 3105270,
-          "name": "Dylan Leonard",
-          "character": "90's Frat Guy",
-          "order": 1190,
-          "profilePath": "/5MkszEn7v2ORBBycNPVkSCvGdfn.jpg"
         },
         {
           "id": 2925539,
@@ -7603,13 +7692,6 @@
           "character": "Elisabeth Lecoeur",
           "order": 584,
           "profilePath": "/yBF2BnHd8pZDAJlit6vU6edw0RH.jpg"
-        },
-        {
-          "id": 3554864,
-          "name": "Arturo Giusi",
-          "character": "le candidat 2",
-          "order": 621,
-          "profilePath": "/hHK3DRrQTIx1hJPqP09J2uPcj33.jpg"
         }
       ]
     },
@@ -7830,7 +7912,7 @@
         {
           "id": 3411032,
           "name": "Elizabeth Danielyan Betty",
-          "character": "Third Girl / Other Student",
+          "character": "Other Student / Third Girl",
           "order": 571,
           "profilePath": ""
         },
@@ -8266,7 +8348,7 @@
           "name": "Yukon Clement",
           "character": "Theo",
           "order": 744,
-          "profilePath": ""
+          "profilePath": "/w85y1ad1FH0BtQCtxtHtgRLrkwu.jpg"
         },
         {
           "id": 3458158,
@@ -8292,7 +8374,7 @@
         {
           "id": 3411133,
           "name": "Melvin Estes",
-          "character": "Bruce / Bruce Sr.",
+          "character": "Bruce Sr. / Bruce",
           "order": 751,
           "profilePath": ""
         },
@@ -8567,21 +8649,21 @@
           "id": 3645998,
           "name": "Natalie Hendrix Tate",
           "character": "Katie Savage",
-          "order": 524,
+          "order": 523,
           "profilePath": ""
         },
         {
           "id": 3790165,
           "name": "Lucy Catharine Haskill",
           "character": "School Aide",
-          "order": 543,
+          "order": 542,
           "profilePath": ""
         },
         {
           "id": 3970440,
           "name": "MaCai Arrington Griffin",
           "character": "Young Theo",
-          "order": 547,
+          "order": 546,
           "profilePath": ""
         }
       ]
@@ -8775,6 +8857,319 @@
           "character": "Delia Rawson",
           "order": 578,
           "profilePath": "/o56i7bDmQU6RcbKlBqrkL1W8ofC.jpg"
+        }
+      ]
+    },
+    "The Gift of Deceit": {
+      "tmdbId": 334700,
+      "candidates": [
+        {
+          "id": 6469735,
+          "name": "Giovanna de Jesus",
+          "character": "Natália Petrov",
+          "order": 8,
+          "profilePath": ""
+        },
+        {
+          "id": 5789627,
+          "name": "Laura Vick",
+          "character": "Tatiana Petrov (Tati)",
+          "order": 10,
+          "profilePath": ""
+        },
+        {
+          "id": 3672668,
+          "name": "Adriana Seiffert",
+          "character": "",
+          "order": 500,
+          "profilePath": ""
+        },
+        {
+          "id": 4646392,
+          "name": "Aline Menezes",
+          "character": "",
+          "order": 501,
+          "profilePath": ""
+        },
+        {
+          "id": 6582992,
+          "name": "Claudio Raposo",
+          "character": "",
+          "order": 503,
+          "profilePath": ""
+        },
+        {
+          "id": 5293041,
+          "name": "Douglas Félix",
+          "character": "",
+          "order": 504,
+          "profilePath": ""
+        },
+        {
+          "id": 5776071,
+          "name": "Isabela Melo",
+          "character": "",
+          "order": 505,
+          "profilePath": "/tuNnYkvO3tdNrrUdktkKW7yncEV.jpg"
+        },
+        {
+          "id": 6443978,
+          "name": "Mariana Palombo",
+          "character": "",
+          "order": 507,
+          "profilePath": ""
+        },
+        {
+          "id": 4156297,
+          "name": "Matheus Ananias",
+          "character": "",
+          "order": 508,
+          "profilePath": ""
+        },
+        {
+          "id": 1416412,
+          "name": "Marianna Mac Nieven",
+          "character": "",
+          "order": 509,
+          "profilePath": ""
+        },
+        {
+          "id": 4982969,
+          "name": "Núria Kiffen",
+          "character": "",
+          "order": 510,
+          "profilePath": ""
+        },
+        {
+          "id": 3196915,
+          "name": "Oscar Fabião",
+          "character": "",
+          "order": 511,
+          "profilePath": "/gWzOC4aOx283skkzHScFmSReVvi.jpg"
+        },
+        {
+          "id": 1748847,
+          "name": "Sérgio Stern",
+          "character": "",
+          "order": 512,
+          "profilePath": "/kGJ4u9MWXbqjS5EXOJ1GLA24q5e.jpg"
+        },
+        {
+          "id": 1674190,
+          "name": "Ruth Cherem",
+          "character": "",
+          "order": 513,
+          "profilePath": ""
+        },
+        {
+          "id": 2776263,
+          "name": "Verônica Bonfim",
+          "character": "Médica",
+          "order": 522,
+          "profilePath": ""
+        },
+        {
+          "id": 1310085,
+          "name": "Fabio Marcoff",
+          "character": "Cristiano Domingos",
+          "order": 524,
+          "profilePath": "/ejHiALunosU3kbzjHhvRKWgcxLA.jpg"
+        },
+        {
+          "id": 5792472,
+          "name": "André Junqueira",
+          "character": "",
+          "order": 531,
+          "profilePath": ""
+        },
+        {
+          "id": 6634174,
+          "name": "Cláudio Egidio Hudolph",
+          "character": "",
+          "order": 533,
+          "profilePath": ""
+        },
+        {
+          "id": 6634175,
+          "name": "Dan Gregorio",
+          "character": "",
+          "order": 534,
+          "profilePath": ""
+        },
+        {
+          "id": 6108719,
+          "name": "Fernanda Cipriano",
+          "character": "",
+          "order": 535,
+          "profilePath": "/evOTNFqIXnVKCEclMzlwrPLIPn2.jpg"
+        },
+        {
+          "id": 4487608,
+          "name": "Genilda Maria",
+          "character": "",
+          "order": 536,
+          "profilePath": ""
+        },
+        {
+          "id": 1931142,
+          "name": "Hélady de Araújo",
+          "character": "",
+          "order": 537,
+          "profilePath": ""
+        },
+        {
+          "id": 4657245,
+          "name": "Jefferson Baptista",
+          "character": "",
+          "order": 538,
+          "profilePath": ""
+        },
+        {
+          "id": 6634185,
+          "name": "Jó Siqueira",
+          "character": "",
+          "order": 539,
+          "profilePath": ""
+        },
+        {
+          "id": 6377375,
+          "name": "Jonas Ponciano",
+          "character": "",
+          "order": 540,
+          "profilePath": "/wLekveDasPFFxuDFAi497ZO2KXt.jpg"
+        },
+        {
+          "id": 6634187,
+          "name": "Moisés Karran",
+          "character": "",
+          "order": 541,
+          "profilePath": ""
+        },
+        {
+          "id": 4704427,
+          "name": "Pedro Paulo Pedral",
+          "character": "",
+          "order": 542,
+          "profilePath": ""
+        },
+        {
+          "id": 4838903,
+          "name": "Valdo Boaventura",
+          "character": "",
+          "order": 543,
+          "profilePath": ""
+        },
+        {
+          "id": 6634188,
+          "name": "André Souza",
+          "character": "",
+          "order": 544,
+          "profilePath": ""
+        },
+        {
+          "id": 6634229,
+          "name": "Ana Tulli",
+          "character": "",
+          "order": 546,
+          "profilePath": ""
+        },
+        {
+          "id": 6232344,
+          "name": "Vera Ferreira",
+          "character": "Claudete",
+          "order": 547,
+          "profilePath": ""
+        },
+        {
+          "id": 1386491,
+          "name": "Bianca Ramoneda",
+          "character": "",
+          "order": 547,
+          "profilePath": ""
+        },
+        {
+          "id": 6224084,
+          "name": "Chica Oliveira",
+          "character": "",
+          "order": 548,
+          "profilePath": ""
+        },
+        {
+          "id": 6634265,
+          "name": "Regina Elena",
+          "character": "",
+          "order": 552,
+          "profilePath": ""
+        },
+        {
+          "id": 4570511,
+          "name": "Cristiana Carvalho",
+          "character": "",
+          "order": 554,
+          "profilePath": ""
+        },
+        {
+          "id": 4483628,
+          "name": "Guto Galvão",
+          "character": "",
+          "order": 555,
+          "profilePath": ""
+        },
+        {
+          "id": 5585859,
+          "name": "Lummy Kin",
+          "character": "",
+          "order": 556,
+          "profilePath": ""
+        },
+        {
+          "id": 6634275,
+          "name": "Tatiana Duarte",
+          "character": "",
+          "order": 559,
+          "profilePath": ""
+        },
+        {
+          "id": 3087934,
+          "name": "Andrea Nascimento",
+          "character": "",
+          "order": 560,
+          "profilePath": ""
+        },
+        {
+          "id": 1207353,
+          "name": "Francisco Salgado",
+          "character": "",
+          "order": 562,
+          "profilePath": "/iQ7WPFNbZGAOU9ZKSv6lpmEWBiu.jpg"
+        },
+        {
+          "id": 3562620,
+          "name": "Iran Meu Nêgo",
+          "character": "",
+          "order": 563,
+          "profilePath": ""
+        },
+        {
+          "id": 6646762,
+          "name": "Phellipe Marques",
+          "character": "",
+          "order": 566,
+          "profilePath": ""
+        },
+        {
+          "id": 3394552,
+          "name": "Rhavine Chrispim",
+          "character": "",
+          "order": 567,
+          "profilePath": "/yPbLZC7PfNJnLd7ntySaQfI6e1z.jpg"
+        },
+        {
+          "id": 6646776,
+          "name": "Virginia Bravo",
+          "character": "",
+          "order": 569,
+          "profilePath": ""
         }
       ]
     },
@@ -9003,7 +9398,7 @@
           "name": "Major Garrett",
           "character": "Major Garrett",
           "order": 838,
-          "profilePath": "/sXqEcN3ZAiC6uZIldgdSEfwMOtX.jpg"
+          "profilePath": "/5GyMU98zCEk0dnpQqE7tV5PhOaw.jpg"
         },
         {
           "id": 3178578,
@@ -9137,13 +9532,6 @@
           "character": "Benny",
           "order": 963,
           "profilePath": ""
-        },
-        {
-          "id": 3618398,
-          "name": "Darius Fraser",
-          "character": "Avery Jones",
-          "order": 971,
-          "profilePath": "/x7iTK4q6CD11AtFjrpBymsFGIaF.jpg"
         },
         {
           "id": 3755251,
@@ -10182,7 +10570,7 @@
         {
           "id": 2246290,
           "name": "Penelope Kapudija",
-          "character": "Harriet Kepner-Avery / Harriet",
+          "character": "Harriet / Harriet Kepner-Avery",
           "order": 2009,
           "profilePath": "/Angw8HgIs7rvPwniDjmiZl1r8w6.jpg"
         },
@@ -10434,7 +10822,7 @@
         {
           "id": 1541627,
           "name": "Nadine Griffith",
-          "character": "Circulating Nurse / ER Nurse",
+          "character": "ER Nurse / Circulating Nurse",
           "order": 2679,
           "profilePath": ""
         },
@@ -10497,7 +10885,7 @@
         {
           "id": 1264802,
           "name": "JoAnna Rhambo",
-          "character": "CCU Nurse / ICU Nurse / Anna / O.R. Nurse / Scrub Nurse / Nurse",
+          "character": "CCU Nurse / O.R. Nurse / Nurse / Scrub Nurse / Anna / ICU Nurse",
           "order": 2831,
           "profilePath": "/3Ll30pGetX7S3N6Aa7UKlF6GvhP.jpg"
         },
@@ -10763,7 +11151,7 @@
         {
           "id": 1491259,
           "name": "Char Sidney",
-          "character": "Flight Doctor / Paramedic",
+          "character": "Paramedic / Flight Doctor",
           "order": 3415,
           "profilePath": ""
         },
@@ -11676,13 +12064,6 @@
           "profilePath": ""
         },
         {
-          "id": 1975629,
-          "name": "Debbie Troche",
-          "character": "Fan 7",
-          "order": 940,
-          "profilePath": "/1M8JbuW9N6SDea1VSCaRPUy4oFw.jpg"
-        },
-        {
           "id": 1752898,
           "name": "Anthony Burkhalter",
           "character": "Fan 11",
@@ -11956,7 +12337,7 @@
           "name": "Nathaniel P. Claridad",
           "character": "Sous Chef",
           "order": 522,
-          "profilePath": "/16OFPQhMvMznByJUb4xrLgEQipe.jpg"
+          "profilePath": "/vpOXFgjm9T8fAXDfVUoRM5qwlDS.jpg"
         },
         {
           "id": 2780002,
@@ -12449,14 +12830,14 @@
         {
           "id": 1106614,
           "name": "Talia Tabin",
-          "character": "Woman #1 (voice) / News Anchor (voice) / Reporter 1 (voice) / Clayface Fan (voice) / Mrs. Calendar (voice)",
+          "character": "News Anchor (voice) / Woman #1 (voice) / Mrs. Calendar (voice) / Reporter 1 (voice) / Clayface Fan (voice)",
           "order": 642,
           "profilePath": "/yHYRy7k0BkDC24egVgs55HkIfwT.jpg"
         },
         {
           "id": 3668060,
           "name": "Sammi Corona-Lampa",
-          "character": "Sofia (voice) / Sophia (voice)",
+          "character": "Sophia (voice) / Sofia (voice)",
           "order": 668,
           "profilePath": ""
         },
@@ -12502,15 +12883,57 @@
           "id": 5583324,
           "name": "Dana Spejh",
           "character": "Alma",
-          "order": 520,
+          "order": 518,
           "profilePath": ""
         },
         {
           "id": 223024,
           "name": "Sunny Williams",
           "character": "Bev",
-          "order": 528,
+          "order": 526,
           "profilePath": "/49nVUHghIz0KLWwPKyfQO6hgdtV.jpg"
+        },
+        {
+          "id": 1856780,
+          "name": "Alex Fitzalan",
+          "character": "Lincoln Trout",
+          "order": 544,
+          "profilePath": "/c14nf6t9bBWoyShL2zAsBPtok02.jpg"
+        },
+        {
+          "id": 2253159,
+          "name": "Kara Cantrell",
+          "character": "Sandra Corbelli",
+          "order": 550,
+          "profilePath": "/rFWQLx9b9zvWqZqWMNvvCM0IuCX.jpg"
+        },
+        {
+          "id": 2251213,
+          "name": "Amy Lynn Church",
+          "character": "Female Customer",
+          "order": 551,
+          "profilePath": ""
+        },
+        {
+          "id": 6077116,
+          "name": "Tremon Massey",
+          "character": "Levi",
+          "order": 555,
+          "profilePath": ""
+        },
+        {
+          "id": 6058053,
+          "name": "Ryan Perich",
+          "character": "Noah",
+          "order": 556,
+          "profilePath": ""
+        },
+        {
+          "id": 1507552,
+          "name": "Giovanni Rodriguez",
+          "character": "Claw",
+          "order": 558,
+          "profilePath": "/kDoNPV2NpXN1pH37pc8UkOcK7MB.jpg"
         }
       ]
     },
@@ -12749,13 +13172,6 @@
           "profilePath": ""
         },
         {
-          "id": 4236744,
-          "name": "Sigismund Häggkvist",
-          "character": "Guigonette #1",
-          "order": 602,
-          "profilePath": ""
-        },
-        {
           "id": 4737525,
           "name": "Angela Alsop",
           "character": "Guigonette #5",
@@ -12774,13 +13190,6 @@
           "name": "Valentin Verdure",
           "character": "Marchand de Tabac / Le Marchand De Tabc",
           "order": 612,
-          "profilePath": ""
-        },
-        {
-          "id": 4737608,
-          "name": "Caolan O'Neil-Forde",
-          "character": "Sacrifice",
-          "order": 615,
           "profilePath": ""
         },
         {
@@ -13531,13 +13940,6 @@
           "profilePath": ""
         },
         {
-          "id": 1570316,
-          "name": "Betsy Hogg",
-          "character": "Casting Assistant",
-          "order": 850,
-          "profilePath": "/bKYc8umBOiW0T4NLxX2CwfeN7gM.jpg"
-        },
-        {
           "id": 3168982,
           "name": "Tamir",
           "character": "Grandmother",
@@ -13931,7 +14333,7 @@
         {
           "id": 5371137,
           "name": "Molly Scarpine",
-          "character": "Stalker Voice (voice) / Female Stalker Voice (voice)",
+          "character": "Female Stalker Voice (voice) / Stalker Voice (voice)",
           "order": 614,
           "profilePath": ""
         },
@@ -13978,7 +14380,7 @@
         {
           "id": 2752903,
           "name": "Nicholas Braico",
-          "character": "Tarrlok - age 3, 5, and 7 (voice) / Kind Spirit #2 (voice)",
+          "character": "Kind Spirit #2 (voice) / Tarrlok - age 3, 5, and 7 (voice)",
           "order": 566,
           "profilePath": ""
         }
@@ -14031,6 +14433,74 @@
           "character": "Doro",
           "order": 501,
           "profilePath": ""
+        }
+      ]
+    },
+    "Marvel's Agent Carter": {
+      "tmdbId": 61550,
+      "candidates": [
+        {
+          "id": 1522496,
+          "name": "Webb Hayes",
+          "character": "Young Michael Carter",
+          "order": 523,
+          "profilePath": "/urQBigA6U72hPwUTWA4sL7VjvjX.jpg"
+        },
+        {
+          "id": 2080004,
+          "name": "Joanna Strapp",
+          "character": "Gloria",
+          "order": 558,
+          "profilePath": "/wHRdNsIhPpllAEezUIb8z6J0QWt.jpg"
+        },
+        {
+          "id": 2115426,
+          "name": "Lisa Pescherine",
+          "character": "Salesclerk",
+          "order": 588,
+          "profilePath": "/6WZdQ3jq3vRSZqjbRkTNhyl0gHb.jpg"
+        },
+        {
+          "id": 2303241,
+          "name": "Robert Buscemi",
+          "character": "Concierge",
+          "order": 610,
+          "profilePath": "/ykKap4WAg3oTFNhSJoguOdHVplP.jpg"
+        },
+        {
+          "id": 2303242,
+          "name": "Kirby Lauryen",
+          "character": "Singer",
+          "order": 613,
+          "profilePath": "/sRogbb5b1QqbIgeEzOZBaNsUcAJ.jpg"
+        },
+        {
+          "id": 1753683,
+          "name": "Jonathan LaVallee",
+          "character": "FBI Agent",
+          "order": 623,
+          "profilePath": "/dOXNdsXqiUDoGhMPaAZt3wkSLW3.jpg"
+        },
+        {
+          "id": 2303243,
+          "name": "Walker Roach",
+          "character": "Radio Actor 'Captain America' / Rawhide Kid",
+          "order": 631,
+          "profilePath": "/uTXA05CrxARGEK13G5btGfRgwDF.jpg"
+        },
+        {
+          "id": 2305197,
+          "name": "Alva Loomis",
+          "character": "LAPD Officer",
+          "order": 633,
+          "profilePath": "/cBl8TLNMrYVJVBBCfRUQCbjhVwN.jpg"
+        },
+        {
+          "id": 1451109,
+          "name": "Timothy Thomas Brown",
+          "character": "Snub Nose",
+          "order": 637,
+          "profilePath": "/3u7ji4nNoRHDs3KFAVsQhV0ptMR.jpg"
         }
       ]
     },
@@ -14133,13 +14603,6 @@
           "name": "Elise Mestichelli",
           "character": "Dancer Mom #7",
           "order": 552,
-          "profilePath": ""
-        },
-        {
-          "id": 6306910,
-          "name": "Niani Feelings",
-          "character": "Dancer Mom #8",
-          "order": 553,
           "profilePath": ""
         },
         {
@@ -15410,7 +15873,7 @@
         {
           "id": 2443988,
           "name": "Bryce McKinney",
-          "character": "Pool Party Guest (uncredited) / Volleyball Player (uncredited)",
+          "character": "Volleyball Player (uncredited) / Pool Party Guest (uncredited)",
           "order": 1731,
           "profilePath": "/pPIQHLXoTj1RPF5DM50T3Wzf40R.jpg"
         },
@@ -16081,7 +16544,7 @@
           "name": "Thom Sesma",
           "character": "Mr. Su",
           "order": 883,
-          "profilePath": ""
+          "profilePath": "/5uyYvNhSD10K1eOIcea2F81kRXf.jpg"
         },
         {
           "id": 1702755,
@@ -16362,13 +16825,6 @@
           "character": "Vanessa",
           "order": 1185,
           "profilePath": "/fV5v8BMiP64WqHpdQChPFUgrzob.jpg"
-        },
-        {
-          "id": 2575279,
-          "name": "Kenneth Boys",
-          "character": "Dennis Poulson",
-          "order": 1190,
-          "profilePath": ""
         },
         {
           "id": 2430796,
@@ -16716,7 +17172,7 @@
         {
           "id": 4221912,
           "name": "Louis Lourens",
-          "character": "Mr. Flint / Samaritan Representative",
+          "character": "Samaritan Representative / Mr. Flint",
           "order": 1411,
           "profilePath": ""
         },
@@ -16952,13 +17408,6 @@
           "profilePath": ""
         },
         {
-          "id": 1689883,
-          "name": "Abbi Snee",
-          "character": "Brittany",
-          "order": 1544,
-          "profilePath": "/2DCzhsNVAEncZpQjoFtqQQ51SpX.jpg"
-        },
-        {
           "id": 3194893,
           "name": "Ashyer Gibbons",
           "character": "Young Shaw",
@@ -17170,7 +17619,7 @@
         {
           "id": 1362871,
           "name": "Will Jennings",
-          "character": "Child Morty Jr. (voice) / Child Roy (voice) / Hunter (voice)",
+          "character": "Child Roy (voice) / Child Morty Jr. (voice) / Hunter (voice)",
           "order": 618,
           "profilePath": ""
         },
@@ -17397,13 +17846,6 @@
           "profilePath": ""
         },
         {
-          "id": 2025821,
-          "name": "Sara Finley",
-          "character": "Marathon Runner",
-          "order": 791,
-          "profilePath": "/jreRWgFOE4irAX9fFfgKbITucW9.jpg"
-        },
-        {
           "id": 3914508,
           "name": "Rodney Smith",
           "character": "Raymond Walker",
@@ -17539,7 +17981,7 @@
         {
           "id": 1842225,
           "name": "Corey Weber",
-          "character": "Richard-Victim / Baseball Coach",
+          "character": "Baseball Coach / Richard-Victim",
           "order": 999,
           "profilePath": "/qanEVgAdaoxyUaC7xhZ6YoKAgMO.jpg"
         },
@@ -18517,7 +18959,7 @@
         },
         {
           "id": 4114764,
-          "name": "Isabelle Schuller",
+          "name": "Isabelle Schuler",
           "character": "Judicial Assistant",
           "order": 555,
           "profilePath": ""
@@ -18750,6 +19192,18 @@
           "character": "Moa",
           "order": 2,
           "profilePath": ""
+        }
+      ]
+    },
+    "Slo Pitch": {
+      "tmdbId": 310890,
+      "candidates": [
+        {
+          "id": 3344500,
+          "name": "Lane Webber",
+          "character": "Lee",
+          "order": 6,
+          "profilePath": "/fX9YtSCPtWYTwoLhuFlrlYXtMnT.jpg"
         }
       ]
     },
@@ -19997,7 +20451,7 @@
         {
           "id": 5921310,
           "name": "Lee G. Ellis",
-          "character": "Enzo's Waiter / Snobby Waiter",
+          "character": "Snobby Waiter / Enzo's Waiter",
           "order": 974,
           "profilePath": ""
         },
@@ -20014,13 +20468,6 @@
           "character": "High School Dancer #3",
           "order": 978,
           "profilePath": ""
-        },
-        {
-          "id": 3786794,
-          "name": "Brady Pierce",
-          "character": "Wolfpack Soldier #3",
-          "order": 979,
-          "profilePath": "/wg7fjkKE6JcI25S5CKGRa7CeNr7.jpg"
         }
       ]
     },
@@ -20619,13 +21066,6 @@
           "character": "SDNY Prosecutor",
           "order": 823,
           "profilePath": "/m48dMdbwQw10gGBCgPmwdkRUsn2.jpg"
-        },
-        {
-          "id": 1271713,
-          "name": "Gannon McHale",
-          "character": "Right Wing Donor",
-          "order": 830,
-          "profilePath": "/AjEiYgnNjHJQNILWsA07n69PTvb.jpg"
         },
         {
           "id": 4665750,
@@ -21249,6 +21689,13 @@
           "profilePath": ""
         },
         {
+          "id": 2927701,
+          "name": "Sunny Daydream Chen",
+          "character": "Passerby",
+          "order": 1146,
+          "profilePath": "/5wQtnxGu5rbrhj2PLVYkTfmqoOw.jpg"
+        },
+        {
           "id": 1874356,
           "name": "Michael Brian",
           "character": "Dan",
@@ -21272,7 +21719,7 @@
         {
           "id": 3083664,
           "name": "Jeffrey Chivers",
-          "character": "Col #1 / Reporter",
+          "character": "Reporter / Col #1",
           "order": 1160,
           "profilePath": ""
         },
@@ -21396,13 +21843,6 @@
           "profilePath": ""
         },
         {
-          "id": 3084833,
-          "name": "Olivia Morandin",
-          "character": "Child",
-          "order": 1249,
-          "profilePath": "/tlGTXve0VlrLEwFWrbE5EiJVRn8.jpg"
-        },
-        {
           "id": 2254058,
           "name": "Ryan Mutama",
           "character": "Cop",
@@ -21463,13 +21903,6 @@
           "name": "Carol McCauley Jackson",
           "character": "Woman",
           "order": 1321,
-          "profilePath": ""
-        },
-        {
-          "id": 1926676,
-          "name": "Kyle Jespersen",
-          "character": "Derek",
-          "order": 1336,
           "profilePath": ""
         },
         {
@@ -21562,7 +21995,7 @@
         {
           "id": 3170416,
           "name": "Ellie Jadav",
-          "character": "Kokoruda / Amelia",
+          "character": "Amelia / Kokoruda",
           "order": 660,
           "profilePath": ""
         },
@@ -22482,6 +22915,193 @@
         }
       ]
     },
+    "Under the Bridge": {
+      "tmdbId": 211358,
+      "candidates": [
+        {
+          "id": 4658352,
+          "name": "Isabella Leon",
+          "character": "Samara Bailey",
+          "order": 504,
+          "profilePath": ""
+        },
+        {
+          "id": 122039,
+          "name": "Meg Roe",
+          "character": "Susan Spiros",
+          "order": 505,
+          "profilePath": "/65pLkiY5S6dTwxN5o1xeqrSF1U6.jpg"
+        },
+        {
+          "id": 2958439,
+          "name": "Evan Rein",
+          "character": "Constable Gardner",
+          "order": 509,
+          "profilePath": ""
+        },
+        {
+          "id": 4658355,
+          "name": "Arta Negahban",
+          "character": "Laila Zahrani",
+          "order": 510,
+          "profilePath": "/2ee8t0iVAIx7oMFUpMzuEUOxIJW.jpg"
+        },
+        {
+          "id": 4409316,
+          "name": "Lucas Noon",
+          "character": "Smalls",
+          "order": 512,
+          "profilePath": ""
+        },
+        {
+          "id": 1943081,
+          "name": "Dayah Brar",
+          "character": "Sajal Virk",
+          "order": 513,
+          "profilePath": "/83XPNKxaxtwXtxHDKx0PYy6JQOm.jpg"
+        },
+        {
+          "id": 4658360,
+          "name": "Nazeem Jang",
+          "character": "Aman Virk",
+          "order": 514,
+          "profilePath": ""
+        },
+        {
+          "id": 4658366,
+          "name": "Violet Dolejsi",
+          "character": "Girl #1",
+          "order": 517,
+          "profilePath": ""
+        },
+        {
+          "id": 4658367,
+          "name": "Vera Arthur",
+          "character": "Girl #2",
+          "order": 518,
+          "profilePath": ""
+        },
+        {
+          "id": 2851767,
+          "name": "Camryn Macdonald",
+          "character": "Colquitz Student #4",
+          "order": 531,
+          "profilePath": ""
+        },
+        {
+          "id": 3810637,
+          "name": "Shannon Cooney",
+          "character": "Server",
+          "order": 538,
+          "profilePath": ""
+        },
+        {
+          "id": 4652903,
+          "name": "Jacob Shoemay",
+          "character": "Teen Jock",
+          "order": 539,
+          "profilePath": "/qMbK0xLJPAAQrHyy2POcLPupQLb.jpg"
+        },
+        {
+          "id": 3802143,
+          "name": "Melvin Voon",
+          "character": "Crip Boy #3",
+          "order": 540,
+          "profilePath": "/mS7lkt1flcgBmFd3cP4rcCT93xE.jpg"
+        },
+        {
+          "id": 4686425,
+          "name": "Illahi Rayani",
+          "character": "Young Suman",
+          "order": 542,
+          "profilePath": ""
+        },
+        {
+          "id": 4686428,
+          "name": "Kiru Srikanth",
+          "character": "Young Tarsem",
+          "order": 547,
+          "profilePath": ""
+        },
+        {
+          "id": 2299517,
+          "name": "Marc Joseph",
+          "character": "Young Raj",
+          "order": 548,
+          "profilePath": "/8qhNbZQYebN7TXX1vvmdHfrX5ya.jpg"
+        },
+        {
+          "id": 558349,
+          "name": "Mikal Grant",
+          "character": "Jehovah's Witness Elder",
+          "order": 551,
+          "profilePath": ""
+        },
+        {
+          "id": 4701039,
+          "name": "Michael J. Bell",
+          "character": "Pushy Reporter",
+          "order": 558,
+          "profilePath": ""
+        },
+        {
+          "id": 1368839,
+          "name": "Scott McAdam",
+          "character": "Reporter #1",
+          "order": 559,
+          "profilePath": ""
+        },
+        {
+          "id": 2965172,
+          "name": "Cassandra Constance Bolinski",
+          "character": "Reporter #2",
+          "order": 560,
+          "profilePath": ""
+        },
+        {
+          "id": 4715192,
+          "name": "Yuriy Pokrovskyy",
+          "character": "Young Boy",
+          "order": 564,
+          "profilePath": ""
+        },
+        {
+          "id": 4715193,
+          "name": "Lucas Mocchi",
+          "character": "Young Boy #2",
+          "order": 565,
+          "profilePath": ""
+        },
+        {
+          "id": 4316653,
+          "name": "Daniel Lindsey",
+          "character": "Juvie Teen",
+          "order": 573,
+          "profilePath": ""
+        },
+        {
+          "id": 4060051,
+          "name": "Mike Kus",
+          "character": "Juvie Guard",
+          "order": 574,
+          "profilePath": ""
+        },
+        {
+          "id": 3966755,
+          "name": "Jérémy Ferland",
+          "character": "Juvie Boy",
+          "order": 576,
+          "profilePath": ""
+        },
+        {
+          "id": 4728864,
+          "name": "Czarina Agustines",
+          "character": "Teen Girl",
+          "order": 577,
+          "profilePath": ""
+        }
+      ]
+    },
     "Veep": {
       "tmdbId": 2947,
       "candidates": [
@@ -22958,7 +23578,7 @@
         {
           "id": 1480857,
           "name": "Kevin B Hartley",
-          "character": "Warehouse Staffer 1961 / Pedestrian",
+          "character": "Pedestrian / Warehouse Staffer 1961",
           "order": 560,
           "profilePath": ""
         },
@@ -22973,665 +23593,658 @@
           "id": 1481012,
           "name": "Kamiran Aldabbagh",
           "character": "Philip",
-          "order": 564,
+          "order": 563,
           "profilePath": ""
         },
         {
           "id": 1481015,
           "name": "Noa May Dorn",
           "character": "Teri - Receptionist",
-          "order": 572,
+          "order": 571,
           "profilePath": ""
         },
         {
           "id": 1481018,
           "name": "Gary Douglas",
           "character": "Phil",
-          "order": 578,
+          "order": 577,
           "profilePath": ""
         },
         {
           "id": 1470308,
           "name": "Devon Richards",
           "character": "Mourning Agen",
-          "order": 583,
+          "order": 582,
           "profilePath": ""
         },
         {
           "id": 1373145,
           "name": "Tricia Braun",
           "character": "Beth Raitt",
-          "order": 586,
+          "order": 585,
           "profilePath": ""
         },
         {
           "id": 1482599,
           "name": "Shannon Currie",
           "character": "Roxanne",
-          "order": 588,
+          "order": 587,
           "profilePath": ""
         },
         {
           "id": 1306547,
           "name": "Julie LeGal",
           "character": "Felice - Lawyer's Assistant",
-          "order": 600,
+          "order": 599,
           "profilePath": ""
         },
         {
           "id": 1482611,
           "name": "Marjorie Chan",
           "character": "Marla",
-          "order": 606,
+          "order": 605,
           "profilePath": ""
         },
         {
           "id": 1482628,
           "name": "Mark Robinson",
           "character": "FBI Agent",
-          "order": 609,
+          "order": 608,
           "profilePath": ""
         },
         {
           "id": 1482632,
           "name": "Ian Batt",
           "character": "Banker #2",
-          "order": 617,
+          "order": 616,
           "profilePath": ""
         },
         {
           "id": 1482635,
           "name": "Jason Novelli",
           "character": "Hotel guest",
-          "order": 622,
+          "order": 621,
           "profilePath": ""
         },
         {
           "id": 1482636,
           "name": "Johnny Larocque",
           "character": "Bike Courier",
-          "order": 623,
+          "order": 622,
           "profilePath": ""
         },
         {
           "id": 1461437,
           "name": "Peter Valdron",
           "character": "Claudia's Dad",
-          "order": 642,
+          "order": 641,
           "profilePath": ""
         },
         {
           "id": 1178764,
           "name": "Eric Murdoch",
           "character": "Ritchie Purcell",
-          "order": 657,
+          "order": 656,
           "profilePath": "/wfK9jOVod4jkGWiP1zuTuC7N0Mi.jpg"
         },
         {
           "id": 2251326,
           "name": "Adam Basheer",
           "character": "Gas Attendant",
-          "order": 662,
+          "order": 661,
           "profilePath": ""
         },
         {
           "id": 1399075,
           "name": "Peter Graham",
           "character": "Jed Fissel",
-          "order": 663,
+          "order": 662,
           "profilePath": ""
         },
         {
           "id": 2252739,
           "name": "Blake Pouliot",
           "character": "Tommy",
-          "order": 670,
+          "order": 669,
           "profilePath": ""
         },
         {
           "id": 1077856,
           "name": "Oliver Masuda",
           "character": "Hostage",
-          "order": 673,
+          "order": 672,
           "profilePath": ""
         },
         {
           "id": 1115326,
           "name": "Caleb Verzyden",
           "character": "Lacell",
-          "order": 678,
+          "order": 677,
           "profilePath": ""
         },
         {
           "id": 2259415,
           "name": "Stephanie Barrett",
           "character": "Alice Liddell",
-          "order": 692,
+          "order": 691,
           "profilePath": ""
         },
         {
           "id": 2259416,
           "name": "Andrea Moseanu",
           "character": "Croupier",
-          "order": 693,
+          "order": 692,
           "profilePath": ""
         },
         {
           "id": 2263935,
           "name": "Ben Gans",
           "character": "Regent Gans",
-          "order": 699,
+          "order": 698,
           "profilePath": ""
         },
         {
           "id": 2263948,
           "name": "Vincent Bellon",
           "character": "Fire Chief",
-          "order": 710,
+          "order": 709,
           "profilePath": ""
         },
         {
           "id": 1924601,
           "name": "Max Dreesen",
           "character": "Kid",
-          "order": 711,
+          "order": 710,
           "profilePath": ""
         },
         {
           "id": 2280072,
           "name": "Olaf Sham",
           "character": "Operating Room Anesthesiologist",
-          "order": 717,
+          "order": 716,
           "profilePath": ""
         },
         {
           "id": 1349905,
           "name": "Karen Skidmore",
           "character": "Woman at Auction",
-          "order": 722,
+          "order": 721,
           "profilePath": ""
         },
         {
           "id": 1177318,
           "name": "Ryan Kelly",
           "character": "Carl",
-          "order": 727,
+          "order": 726,
           "profilePath": ""
         },
         {
           "id": 2023601,
           "name": "Lilette Wiens",
           "character": "ER Nurse",
-          "order": 729,
+          "order": 728,
           "profilePath": ""
-        },
-        {
-          "id": 2155963,
-          "name": "Jordan Pettle",
-          "character": "Private Johnson",
-          "order": 737,
-          "profilePath": "/ePhgmTwys0O0FWzX9HWm2WVbNfU.jpg"
         },
         {
           "id": 2281982,
           "name": "Brent Buchanan",
           "character": "Union Private Gibbs",
-          "order": 739,
+          "order": 738,
           "profilePath": ""
         },
         {
           "id": 2281983,
           "name": "Tim Daugulis",
           "character": "Confederate Re-Enactor",
-          "order": 740,
+          "order": 739,
           "profilePath": ""
         },
         {
           "id": 2284600,
           "name": "Jayne Collins",
           "character": "Nora Varley",
-          "order": 752,
+          "order": 751,
           "profilePath": ""
         },
         {
           "id": 2284602,
           "name": "Matthew Campbell",
           "character": "Doug Varley",
-          "order": 755,
+          "order": 754,
           "profilePath": ""
         },
         {
           "id": 116485,
           "name": "David Storch",
           "character": "Vincent Crowley",
-          "order": 756,
+          "order": 755,
           "profilePath": "/EOlUYjDFXalgvoLHa8b0lXHsH8.jpg"
         },
         {
           "id": 1251964,
           "name": "Hannah Hogan",
           "character": "Young Lady",
-          "order": 764,
+          "order": 763,
           "profilePath": "/gNqvuryiO3HlIwBQHxC7wpoCcbp.jpg"
         },
         {
           "id": 2019069,
           "name": "Natalie Urquhart",
           "character": "Hannah",
-          "order": 768,
+          "order": 767,
           "profilePath": ""
         },
         {
           "id": 2284611,
           "name": "Geoff Willingham",
           "character": "Musician",
-          "order": 771,
+          "order": 770,
           "profilePath": ""
         },
         {
           "id": 2286870,
           "name": "Ashton Doudelet",
           "character": "Jeff McMasters",
-          "order": 786,
+          "order": 785,
           "profilePath": ""
         },
         {
           "id": 2286875,
           "name": "Meghan Greeley",
           "character": "Viola",
-          "order": 789,
+          "order": 788,
           "profilePath": ""
         },
         {
           "id": 2286877,
           "name": "Llyandra Ariel Evans-Jones",
           "character": "Jeannie",
-          "order": 790,
+          "order": 789,
           "profilePath": ""
         },
         {
           "id": 2286881,
           "name": "Harrison Smith",
           "character": "Young Pete Lattimer",
-          "order": 796,
+          "order": 795,
           "profilePath": ""
         },
         {
           "id": 2286884,
           "name": "Cameron Bryson",
           "character": "Young MacPherson",
-          "order": 802,
+          "order": 801,
           "profilePath": ""
         },
         {
           "id": 2286886,
           "name": "Michelle Spira",
           "character": "Girl In Accident",
-          "order": 803,
+          "order": 802,
           "profilePath": ""
         },
         {
           "id": 2286887,
           "name": "Graham Hines",
           "character": "Megan's Boyfriend",
-          "order": 804,
+          "order": 803,
           "profilePath": ""
         },
         {
           "id": 2286888,
           "name": "Slavash Khavarnfiad",
           "character": "Mugger",
-          "order": 805,
+          "order": 804,
           "profilePath": ""
         },
         {
           "id": 2288908,
           "name": "Craig Cornfield",
           "character": "J.T.",
-          "order": 812,
+          "order": 811,
           "profilePath": ""
         },
         {
           "id": 574853,
           "name": "Jesse Nerenberg",
           "character": "Moose",
-          "order": 813,
+          "order": 812,
           "profilePath": ""
         },
         {
           "id": 2286882,
           "name": "Spencer Paul",
           "character": "Young Walter Sykes / Walter Sykes (12 yrs)",
-          "order": 817,
+          "order": 816,
           "profilePath": ""
         },
         {
           "id": 2291042,
           "name": "Gregory Dasilva",
           "character": "Guard",
-          "order": 831,
+          "order": 830,
           "profilePath": ""
         },
         {
           "id": 2295860,
           "name": "Sal Figliomeni",
           "character": "Accountant",
-          "order": 849,
+          "order": 848,
           "profilePath": ""
         },
         {
           "id": 2295862,
           "name": "Julianna Paul",
           "character": "Daughter",
-          "order": 851,
+          "order": 850,
           "profilePath": ""
         },
         {
           "id": 1486835,
           "name": "Joel Lacoursiere",
           "character": "Security Guard",
-          "order": 855,
+          "order": 854,
           "profilePath": ""
         },
         {
           "id": 2297098,
           "name": "Hannah Goodjohn",
           "character": "Tia",
-          "order": 864,
+          "order": 863,
           "profilePath": ""
         },
         {
           "id": 2297100,
           "name": "Tran Bronstein",
           "character": "Bank Customer",
-          "order": 868,
+          "order": 867,
           "profilePath": ""
         },
         {
           "id": 2299690,
           "name": "Andrew Pigott",
           "character": "Alex",
-          "order": 876,
+          "order": 875,
           "profilePath": ""
         },
         {
           "id": 2299692,
           "name": "Brett Geddes",
           "character": "Declan",
-          "order": 877,
+          "order": 876,
           "profilePath": "/8kiFOLxKy1t9P3kvMuxsWgtUgMs.jpg"
         },
         {
           "id": 2299694,
           "name": "Victor Fantaccione",
           "character": "Pierce",
-          "order": 878,
+          "order": 877,
           "profilePath": ""
         },
         {
           "id": 2299711,
           "name": "Jackson Hodge-Carter",
           "character": "4-yr Old Boy",
-          "order": 898,
+          "order": 897,
           "profilePath": ""
         },
         {
           "id": 2300601,
           "name": "Tricelle Cummings",
           "character": "EMT / Alice",
-          "order": 908,
+          "order": 907,
           "profilePath": ""
         },
         {
           "id": 2301458,
           "name": "Gordon S. Miller",
           "character": "Barry Byck",
-          "order": 912,
+          "order": 911,
           "profilePath": "/y3qIMEDBTfcHmKeNOSBC5dOnPk7.jpg"
         },
         {
           "id": 2301460,
           "name": "James Jabbour",
           "character": "Karl Irving",
-          "order": 914,
+          "order": 913,
           "profilePath": ""
         },
         {
           "id": 51938,
           "name": "Shawn Lawrence",
           "character": "Hank Siskel",
-          "order": 923,
+          "order": 922,
           "profilePath": "/tuNt9uwqK9iJ5chEKVF8Jh2nO0L.jpg"
         },
         {
           "id": 1690507,
           "name": "Andy Boorman",
           "character": "Lenny Bukowski",
-          "order": 929,
+          "order": 928,
           "profilePath": ""
         },
         {
           "id": 2302330,
           "name": "Keira Loughran",
           "character": "Nurse Stacy",
-          "order": 932,
+          "order": 931,
           "profilePath": ""
         },
         {
           "id": 52711,
           "name": "Nicholas Pasco",
           "character": "Tully",
-          "order": 934,
+          "order": 933,
           "profilePath": "/bp4cg7ln6bnB2DP6ogx3C45jxPq.jpg"
         },
         {
           "id": 2302332,
           "name": "Tebor Brosch",
           "character": "Worker",
-          "order": 936,
+          "order": 935,
           "profilePath": ""
         },
         {
           "id": 2302335,
           "name": "Kelby Bedeau",
           "character": "Siskel's Man",
-          "order": 938,
+          "order": 937,
           "profilePath": ""
         },
         {
           "id": 2302342,
           "name": "John Koniditsiotis",
           "character": "Siskel's Man",
-          "order": 940,
+          "order": 939,
           "profilePath": ""
         },
         {
           "id": 2216382,
           "name": "Angelo Tucci",
           "character": "Brother Dimitri",
-          "order": 948,
+          "order": 947,
           "profilePath": "/8FzQ4KcyzUCFQ6gzP6e9lj6tKTN.jpg"
         },
         {
           "id": 2303216,
           "name": "Davide D'Izzia",
           "character": "Brother With a Knife",
-          "order": 950,
+          "order": 949,
           "profilePath": ""
         },
         {
           "id": 2305938,
           "name": "Michal Grzejszczak",
           "character": "Karl Steinbrück",
-          "order": 958,
+          "order": 957,
           "profilePath": ""
         },
         {
           "id": 2305939,
           "name": "Costa Tovarnisky",
           "character": "Customs Agent",
-          "order": 959,
+          "order": 958,
           "profilePath": ""
         },
         {
           "id": 2299714,
           "name": "Melissa Kramer",
-          "character": "Woman in Bathroom / Nurse",
-          "order": 970,
+          "character": "Nurse / Woman in Bathroom",
+          "order": 969,
           "profilePath": ""
         },
         {
           "id": 1371863,
           "name": "Gavin Williams",
           "character": "Devil's Share Jockey",
-          "order": 988,
+          "order": 987,
           "profilePath": "/fewYAecJRdN57uIFj4NBT1x3zzr.jpg"
         },
         {
           "id": 2309063,
           "name": "Terrence Bryant",
           "character": "Monty's Doctor",
-          "order": 989,
+          "order": 988,
           "profilePath": ""
         },
         {
           "id": 2309064,
           "name": "Steve Coombes",
           "character": "Golfer",
-          "order": 993,
+          "order": 992,
           "profilePath": ""
         },
         {
           "id": 1282739,
           "name": "Alex Courey",
           "character": "Donny Shultz",
-          "order": 998,
+          "order": 997,
           "profilePath": ""
         },
         {
           "id": 2311692,
           "name": "Brian J. Graham",
           "character": "Officer Curtis",
-          "order": 999,
+          "order": 998,
           "profilePath": ""
         },
         {
           "id": 216553,
           "name": "Todd Sandomirsky",
           "character": "Tony",
-          "order": 1005,
+          "order": 1004,
           "profilePath": "/EcN8UB7soLUvZpTrTa9z0B9hEp.jpg"
         },
         {
           "id": 1461440,
           "name": "Deklon Roberts",
           "character": "Armored Car Guard",
-          "order": 1008,
+          "order": 1007,
           "profilePath": ""
         },
         {
           "id": 2314065,
           "name": "Jake Hays",
           "character": "Musician",
-          "order": 1013,
+          "order": 1012,
           "profilePath": "/mvicfbCgLFqWwPLZZcUqQTyxnUT.jpg"
         },
         {
           "id": 2314069,
           "name": "Mark Weatherley",
           "character": "D.A. Terry Chambers",
-          "order": 1015,
+          "order": 1014,
           "profilePath": ""
         },
         {
           "id": 574851,
           "name": "Drew Dafoe",
           "character": "Spencer",
-          "order": 1018,
+          "order": 1017,
           "profilePath": ""
         },
         {
           "id": 2306898,
           "name": "Thet Win",
           "character": "The Quant",
-          "order": 1020,
+          "order": 1019,
           "profilePath": ""
         },
         {
           "id": 2314070,
           "name": "Shamit Paul",
           "character": "Paramedic",
-          "order": 1023,
+          "order": 1022,
           "profilePath": ""
         },
         {
           "id": 2314073,
           "name": "Steven Gallagher",
           "character": "Doctor",
-          "order": 1024,
+          "order": 1023,
           "profilePath": ""
         },
         {
           "id": 2314791,
           "name": "Nathalie Nadon",
           "character": "Duchess",
-          "order": 1030,
+          "order": 1029,
           "profilePath": ""
         },
         {
           "id": 1739633,
           "name": "Mike Kirby",
           "character": "Surgeon",
-          "order": 1038,
+          "order": 1037,
           "profilePath": ""
         },
         {
           "id": 2318459,
           "name": "Fiona Byrne",
           "character": "Claudia's Mom",
-          "order": 1041,
+          "order": 1040,
           "profilePath": ""
         },
         {
           "id": 2320795,
           "name": "Tayves Fiddis",
           "character": "Frat Boy",
-          "order": 1063,
+          "order": 1062,
           "profilePath": ""
         },
         {
           "id": 2320796,
           "name": "Gibran Hassan",
           "character": "Frat Boy",
-          "order": 1064,
+          "order": 1063,
           "profilePath": ""
         },
         {
           "id": 2320798,
           "name": "Morgan Lever",
           "character": "Frat Boy",
-          "order": 1067,
+          "order": 1066,
           "profilePath": "/kgN4JCUrCbU1lKJWiKsknqD0r5I.jpg"
         },
         {
           "id": 2320799,
           "name": "Carmen Araiza",
           "character": "Esperanza",
-          "order": 1068,
+          "order": 1067,
           "profilePath": ""
         },
         {
           "id": 2320800,
           "name": "Stefania Serna",
           "character": "Lupe",
-          "order": 1069,
+          "order": 1068,
           "profilePath": ""
         },
         {
           "id": 3976037,
           "name": "Luke Aquilina",
           "character": "Bellhop / Alice",
-          "order": 1092,
+          "order": 1091,
           "profilePath": ""
         }
       ]
@@ -24507,6 +25120,13 @@
       "tmdbId": 113367,
       "candidates": [
         {
+          "id": 1856780,
+          "name": "Alex Fitzalan",
+          "character": "Seth Novak",
+          "order": 1,
+          "profilePath": "/c14nf6t9bBWoyShL2zAsBPtok02.jpg"
+        },
+        {
           "id": 2947457,
           "name": "Quentin Warren",
           "character": "Riko",
@@ -24518,13 +25138,6 @@
           "name": "Bridget Kallal",
           "character": "Rachel Reid",
           "order": 506,
-          "profilePath": ""
-        },
-        {
-          "id": 1399789,
-          "name": "Gabrielle Henderson",
-          "character": "Dana Filmore",
-          "order": 508,
           "profilePath": ""
         },
         {
@@ -24654,7 +25267,7 @@
         {
           "id": 4699112,
           "name": "Hang Nhi Nguyen",
-          "character": "Luca Bear / Luca Baer",
+          "character": "Luca Baer / Luca Bear",
           "order": 503,
           "profilePath": ""
         },
@@ -24668,7 +25281,7 @@
         {
           "id": 2921868,
           "name": "Le-Thanh Ho",
-          "character": "Linh / Linh Baer",
+          "character": "Linh Baer / Linh",
           "order": 508,
           "profilePath": ""
         },
@@ -24736,7 +25349,7 @@
         {
           "id": 1815046,
           "name": "Josh Bertwistle",
-          "character": "Vinnie / Big Bubba",
+          "character": "Big Bubba / Vinnie",
           "order": 556,
           "profilePath": ""
         },
@@ -24900,13 +25513,6 @@
           "profilePath": "/mIIrEWXSB7rApjNdLCYWc64HTuB.jpg"
         },
         {
-          "id": 4095447,
-          "name": "Silvana Estifanos",
-          "character": "Teen Britney",
-          "order": 562,
-          "profilePath": "/n322Kg2lpVkXvzZ5plRy9lOE2XY.jpg"
-        },
-        {
           "id": 5319907,
           "name": "Caroline Shaw",
           "character": "Featured Vocalist",
@@ -25005,13 +25611,6 @@
           "profilePath": ""
         },
         {
-          "id": 1432092,
-          "name": "Brahm Taylor",
-          "character": "No Eyed Man",
-          "order": 663,
-          "profilePath": "/pI8rNrjznQke4NLafogvPXTZNFi.jpg"
-        },
-        {
           "id": 3434918,
           "name": "Ranon Lucas",
           "character": "Howling Boy",
@@ -25073,13 +25672,6 @@
           "character": "Tyler (uncredited)",
           "order": 710,
           "profilePath": ""
-        },
-        {
-          "id": 6044551,
-          "name": "Eliott Hameau",
-          "character": "High school student (uncredited)",
-          "order": 711,
-          "profilePath": "/eCb7EWMx0bmOeoHHaaI23X4crWp.jpg"
         },
         {
           "id": 6044554,
